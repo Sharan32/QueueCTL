@@ -1,0 +1,21 @@
+{
+  "name": "queuectl",
+  "version": "1.0.0",
+  "description": "CLI-based background job queue with workers, retries, backoff, and DLQ",
+  "type": "module",
+  "bin": {
+    "queuectl": "bin/queuectl.js"
+  },
+  "scripts": {
+    "start": "node bin/queuectl.js",
+    "worker": "node bin/queuectl.js worker start",
+    "test:demo": "bash scripts/test.sh"
+  },
+  "dependencies": {
+    "better-sqlite3": "^11.8.1",
+    "chalk": "^5.3.0",
+    "commander": "^12.1.0",
+    "dayjs": "^1.11.13",
+    "uuid": "^11.0.3"
+  }
+}
